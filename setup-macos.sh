@@ -27,6 +27,7 @@ brew install zoxide
 brew install bat
 brew install screenfetch
 brew install nvm
+brew install pnpm # optional
 # neovim and related
 brew install ripgrep
 brew install fd
