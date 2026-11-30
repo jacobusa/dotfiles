@@ -150,6 +150,7 @@
 - `z` → see fold menu
 - `g` → go-to menu
 - `s` → Replace and insert mode
+- `snacksnvimgitpicker TAB` → Toggle git stage and unstage for selected file
 
 ### Lazygit
 
