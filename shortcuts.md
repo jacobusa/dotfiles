@@ -204,3 +204,6 @@
 - `CMD + K` → Toggle chat inline edit
 - `ESCAPE` → Close inline edit
 
+### Claude Code
+
+- `answertreefocus SHIFT + TAB` → Answer but also add extra context
