@@ -151,7 +151,8 @@
 - `g` → go-to menu
 - `s` → Replace and insert mode
 - `snacksnvimgitpicker TAB` → Toggle git stage and unstage for selected file
-- `za` → JSON file: Toggle fold json under cursor
+- `za` → JSON file: Toggle open fold json under cursor
+- `zc` → JSON file: Toggle close fold json under cursor
 - `zA` → JSON file: Toggle fold all nested json under cursor
 - `zM` → JSON file: Fold entire all file
 - `zR` → JSON file: Expand entire all file
